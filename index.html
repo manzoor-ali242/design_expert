@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Harmony Interiors — Premium interior design solutions in Karachi. Transform your space with our expert design team. Your Space, Our Expertise.">
+  <meta name="keywords" content="interior design, Karachi, home design, office design, luxury interiors, Harmony Interiors">
+  <meta name="author" content="DA Harmony Interiors">
+  <title>Harmony Interiors — Your Space . Our Expertise</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🏠%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-logo">
+      <svg viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20 50V25C20 18 25 10 35 10C45 10 50 18 50 25V50" stroke="#C8A84E" stroke-width="4" fill="none"/>
+        <path d="M50 50V25C50 18 55 10 65 10C75 10 80 18 80 25V50" stroke="#C8A84E" stroke-width="4" fill="none"/>
+        <line x1="15" y1="32" x2="85" y2="32" stroke="#C8A84E" stroke-width="3"/>
+        <rect x="10" y="50" width="80" height="3" rx="1.5" fill="#C8A84E"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#home" class="nav-logo">
+        <div class="nav-logo-icon">
+          <svg viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 50V25C20 18 25 10 35 10C45 10 50 18 50 25V50" stroke="#C8A84E" stroke-width="4" fill="none"/>
+            <path d="M50 50V25C50 18 55 10 65 10C75 10 80 18 80 25V50" stroke="#C8A84E" stroke-width="4" fill="none"/>
+            <line x1="15" y1="32" x2="85" y2="32" stroke="#C8A84E" stroke-width="3"/>
+            <rect x="10" y="50" width="80" height="3" rx="1.5" fill="#C8A84E"/>
+          </svg>
+        </div>
+        <div class="nav-logo-text">
+          <span class="nav-logo-name">Harmony Interiors</span>
+          <span class="nav-logo-tagline">Your Space · Our Expertise</span>
+        </div>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#testimonials" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#contact" class="nav-cta">Get a Quote</a>
+      </div>
+
+      <div class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="images/hero.jpg" alt="Luxury Interior Design" loading="eager">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          Premium Interior Design Studio
+        </div>
+        <h1 class="hero-title">
+          Crafting <span class="highlight">Timeless</span> Spaces You'll Love
+        </h1>
+        <p class="hero-description">
+          We transform ordinary spaces into extraordinary experiences. From concept to completion, our team delivers bespoke interior solutions that reflect your unique style and elevate your everyday living.
+        </p>
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn btn-primary btn-lg">
+            Explore Our Work
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <a href="#contact" class="btn btn-outline btn-lg">
+            Book Consultation
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-value">500+</div>
+            <div class="hero-stat-label">Projects Completed</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value">15+</div>
+            <div class="hero-stat-label">Years Experience</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value">98%</div>
+            <div class="hero-stat-label">Client Satisfaction</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">What We Offer</div>
+        <h2 class="section-title">Our Premium Services</h2>
+        <p class="section-subtitle">From concept to completion, we offer comprehensive interior design services tailored to your unique vision.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+          </div>
+          <h3 class="service-title">Residential Design</h3>
+          <p class="service-desc">Transform your home into a sanctuary of style and comfort. We create living spaces that perfectly balance aesthetics with functionality.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+          </div>
+          <h3 class="service-title">Commercial Spaces</h3>
+          <p class="service-desc">Design workspaces that inspire productivity and impress clients. Our commercial solutions blend brand identity with functional excellence.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+          </div>
+          <h3 class="service-title">Space Planning</h3>
+          <p class="service-desc">Strategic layout optimization that maximizes every square foot. We ensure seamless flow and purposeful arrangement in any space.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path><circle cx="11" cy="11" r="2"></circle></svg>
+          </div>
+          <h3 class="service-title">Custom Furniture</h3>
+          <p class="service-desc">Bespoke furniture pieces designed exclusively for your space. Each piece is crafted to complement your interior perfectly.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+          </div>
+          <h3 class="service-title">Renovation</h3>
+          <p class="service-desc">Breathe new life into existing spaces with our expert renovation services. We modernize and upgrade while preserving character.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          </div>
+          <h3 class="service-title">Lighting Design</h3>
+          <p class="service-desc">Expert lighting solutions that set the mood and enhance your interiors. From ambient to accent, we create the perfect atmosphere.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrapper reveal-left">
+          <div class="about-image">
+            <img src="images/team.jpg" alt="Our Design Team">
+          </div>
+          <div class="about-image-accent"></div>
+          <div class="about-experience-badge">
+            <div class="about-experience-number">15+</div>
+            <div class="about-experience-text">Years of Excellence</div>
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <div class="section-label" style="justify-content: flex-start;">About Us</div>
+          <h2 class="section-title" style="text-align: left;">Creating Spaces That <br>Inspire & Delight</h2>
+          <p class="about-text">
+            Founded by <strong>Abuzar Ghaffari</strong>, Harmony Interiors has been at the forefront of luxury interior design in Karachi. We believe that every space tells a story, and our mission is to help you tell yours beautifully.
+          </p>
+          <p class="about-text">
+            Our team of passionate designers combines creativity with technical expertise to deliver spaces that are not only visually stunning but also deeply functional and comfortable.
+          </p>
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="about-feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <span class="about-feature-text">Premium Materials</span>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <span class="about-feature-text">Expert Craftsmen</span>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <span class="about-feature-text">On-time Delivery</span>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <span class="about-feature-text">24/7 Support</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-dark btn-lg">
+            Learn More About Us
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="portfolio section" id="portfolio">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Our Work</div>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">A curated selection of our finest interior design projects showcasing our commitment to excellence.</p>
+      </div>
+      <div class="portfolio-tabs reveal">
+        <button class="portfolio-tab active" data-filter="all">All Projects</button>
+        <button class="portfolio-tab" data-filter="living">Living Room</button>
+        <button class="portfolio-tab" data-filter="bedroom">Bedroom</button>
+        <button class="portfolio-tab" data-filter="kitchen">Kitchen</button>
+        <button class="portfolio-tab" data-filter="office">Office</button>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-item large reveal" data-category="living">
+          <img src="images/lounge.jpg" alt="Modern Luxury Lounge">
+          <div class="portfolio-overlay">
+            <span class="portfolio-category">Living Room</span>
+            <span class="portfolio-name">Royal Palm Residence</span>
+          </div>
+          <div class="portfolio-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </div>
+        </div>
+        <div class="portfolio-item reveal" data-category="bedroom">
+          <img src="images/bedroom.jpg" alt="Elegant Master Bedroom">
+          <div class="portfolio-overlay">
+            <span class="portfolio-category">Bedroom</span>
+            <span class="portfolio-name">Serene Master Suite</span>
+          </div>
+          <div class="portfolio-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </div>
+        </div>
+        <div class="portfolio-item reveal" data-category="kitchen">
+          <img src="images/kitchen.jpg" alt="Premium Kitchen Design">
+          <div class="portfolio-overlay">
+            <span class="portfolio-category">Kitchen</span>
+            <span class="portfolio-name">Marble & Gold Kitchen</span>
+          </div>
+          <div class="portfolio-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </div>
+        </div>
+        <div class="portfolio-item reveal" data-category="office">
+          <img src="images/office.jpg" alt="Corporate Office Design">
+          <div class="portfolio-overlay">
+            <span class="portfolio-category">Office</span>
+            <span class="portfolio-name">Executive Suite</span>
+          </div>
+          <div class="portfolio-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </div>
+        </div>
+        <div class="portfolio-item reveal" data-category="living">
+          <img src="images/bathroom.jpg" alt="Luxury Bathroom">
+          <div class="portfolio-overlay">
+            <span class="portfolio-category">Bathroom</span>
+            <span class="portfolio-name">Spa Retreat Bathroom</span>
+          </div>
+          <div class="portfolio-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </div>
+        </div>
+        <div class="portfolio-item reveal" data-category="living">
+          <img src="images/dining.jpg" alt="Luxury Dining Room">
+          <div class="portfolio-overlay">
+            <span class="portfolio-category">Dining Room</span>
+            <span class="portfolio-name">Grand Dining Hall</span>
+          </div>
+          <div class="portfolio-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="process section" id="process">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">How It Works</div>
+        <h2 class="section-title">Our Design Process</h2>
+        <p class="section-subtitle">A seamless journey from your initial vision to a beautifully realized space.</p>
+      </div>
+      <div class="process-timeline">
+        <div class="process-step reveal">
+          <div class="process-number">01</div>
+          <h3 class="process-title">Consultation</h3>
+          <p class="process-desc">We discuss your vision, preferences, and requirements in a detailed initial meeting.</p>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-number">02</div>
+          <h3 class="process-title">Concept Design</h3>
+          <p class="process-desc">Our team creates mood boards, 3D renders, and detailed design concepts for your approval.</p>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-number">03</div>
+          <h3 class="process-title">Development</h3>
+          <p class="process-desc">We source materials, coordinate with craftsmen, and bring the approved design to life.</p>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-number">04</div>
+          <h3 class="process-title">Delivery</h3>
+          <p class="process-desc">Final installation, styling, and handover of your beautifully transformed space.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Testimonials</div>
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-subtitle">Don't just take our word for it — hear from the homeowners and businesses we've helped.</p>
+      </div>
+      <div class="testimonials-slider">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          </div>
+          <p class="testimonial-text">"Harmony Interiors transformed our entire home beyond what we ever imagined. Their attention to detail and understanding of our vision was exceptional. Truly a world-class experience."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AK</div>
+            <div class="testimonial-info">
+              <h4>Ahmed Khan</h4>
+              <p>Homeowner, DHA Karachi</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          </div>
+          <p class="testimonial-text">"Our office redesign by Harmony Interiors has completely changed the way we work. The space is more productive, inviting, and truly reflects our brand. Highly recommended!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SR</div>
+            <div class="testimonial-info">
+              <h4>Sarah Rizvi</h4>
+              <p>CEO, TechVault Solutions</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          </div>
+          <p class="testimonial-text">"From the first consultation to the final reveal, everything was seamless. The team's creativity and professionalism set them apart. Our villa looks absolutely stunning!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">FM</div>
+            <div class="testimonial-info">
+              <h4>Faisal Mahmood</h4>
+              <p>Homeowner, Clifton Block 5</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title">Let's Create Something Beautiful</h2>
+        <p class="section-subtitle">Ready to transform your space? Reach out to us and let's start your design journey.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <h3 class="contact-info-title">We'd love to hear from you</h3>
+          <p class="contact-info-text">Whether you're planning a complete renovation or just need design guidance, our team is here to help bring your vision to life.</p>
+          <div class="contact-details">
+            <div class="contact-detail">
+              <div class="contact-detail-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div>
+                <div class="contact-detail-label">Phone</div>
+                <div class="contact-detail-value">+92 306 3191880</div>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div>
+                <div class="contact-detail-label">Email</div>
+                <div class="contact-detail-value">daharmonyinteriors@gmail.com</div>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div>
+                <div class="contact-detail-label">Office</div>
+                <div class="contact-detail-value">Office No A95, Street No 3,<br>Korangi Creek, Karachi</div>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              </div>
+              <div>
+                <div class="contact-detail-label">Working Hours</div>
+                <div class="contact-detail-value">Mon – Sat: 10:00 AM – 7:00 PM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-card reveal-right">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="firstName">First Name</label>
+                <input class="form-input" type="text" id="firstName" placeholder="Enter your first name" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="lastName">Last Name</label>
+                <input class="form-input" type="text" id="lastName" placeholder="Enter your last name">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="email">Email Address</label>
+                <input class="form-input" type="email" id="email" placeholder="your@email.com" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="phone">Phone Number</label>
+                <input class="form-input" type="tel" id="phone" placeholder="+92 xxx xxxxxxx">
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="service">Service Interested In</label>
+              <select class="form-input" id="service">
+                <option value="">Select a service</option>
+                <option value="residential">Residential Design</option>
+                <option value="commercial">Commercial Spaces</option>
+                <option value="renovation">Renovation</option>
+                <option value="furniture">Custom Furniture</option>
+                <option value="consultation">Design Consultation</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="message">Message</label>
+              <textarea class="form-textarea" id="message" placeholder="Tell us about your project..." rows="4"></textarea>
+            </div>
+            <div class="form-submit">
+              <button type="submit" class="btn btn-primary btn-lg">
+                Send Message
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="footer-logo-icon">
+              <svg viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20 50V25C20 18 25 10 35 10C45 10 50 18 50 25V50" stroke="#C8A84E" stroke-width="4" fill="none"/>
+                <path d="M50 50V25C50 18 55 10 65 10C75 10 80 18 80 25V50" stroke="#C8A84E" stroke-width="4" fill="none"/>
+                <line x1="15" y1="32" x2="85" y2="32" stroke="#C8A84E" stroke-width="3"/>
+                <rect x="10" y="50" width="80" height="3" rx="1.5" fill="#C8A84E"/>
+              </svg>
+            </div>
+            <div class="footer-logo-text">
+              <span class="footer-logo-name">Harmony Interiors</span>
+              <span class="footer-logo-tagline">Your Space · Our Expertise</span>
+            </div>
+          </div>
+          <p class="footer-desc">Creating exceptional interior spaces that inspire and delight. Based in Karachi, serving clients across Pakistan.</p>
+          <div class="footer-social">
+            <!-- Facebook -->
+            <a href="https://facebook.com/daharmonyinteriors" class="footer-social-link" aria-label="Facebook" target="_blank">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <!-- Instagram -->
+            <a href="https://instagram.com/daharmonyinteriors" class="footer-social-link" aria-label="Instagram" target="_blank">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <!-- WhatsApp -->
+            <a href="https://wa.me/923063191880" class="footer-social-link" aria-label="WhatsApp" target="_blank">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            </a>
+            <!-- LinkedIn -->
+            <a href="https://linkedin.com/company/daharmonyinteriors" class="footer-social-link" aria-label="LinkedIn" target="_blank">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Quick Links</h4>
+          <div class="footer-links">
+            <a href="#home" class="footer-link">Home</a>
+            <a href="#services" class="footer-link">Services</a>
+            <a href="#about" class="footer-link">About Us</a>
+            <a href="#portfolio" class="footer-link">Portfolio</a>
+            <a href="#testimonials" class="footer-link">Testimonials</a>
+            <a href="#contact" class="footer-link">Contact</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Services</h4>
+          <div class="footer-links">
+            <a href="#services" class="footer-link">Residential Design</a>
+            <a href="#services" class="footer-link">Commercial Spaces</a>
+            <a href="#services" class="footer-link">Space Planning</a>
+            <a href="#services" class="footer-link">Custom Furniture</a>
+            <a href="#services" class="footer-link">Renovation</a>
+            <a href="#services" class="footer-link">Lighting Design</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Contact Info</h4>
+          <div class="footer-links">
+            <span class="footer-link">+92 306 3191880</span>
+            <span class="footer-link">daharmonyinteriors@gmail.com</span>
+            <span class="footer-link">Office No A95, Street No 3</span>
+            <span class="footer-link">Korangi Creek, Karachi</span>
+            <a href="https://www.daharmonyinteriors.com" class="footer-link" target="_blank">www.daharmonyinteriors.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2024 DA Harmony Interiors. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="privacy.html" class="footer-bottom-link">Privacy Policy</a>
+          <a href="#" class="footer-bottom-link">Terms of Service</a>
+          <a href="#" class="footer-bottom-link">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
